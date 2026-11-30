@@ -4,7 +4,7 @@
 
 ## Run the application
 
-[Open the interactive simulation](https://riskibasrin-cell.github.io/intrusion-cooling-2D/)
+[Open the interactive simulation](https://riskibasrin-cell.github.io/Intrusion-cooling-2D-final-/)
 
 The application runs Python directly in the browser using Pyodide in a Web Worker. No backend server is required.
 
